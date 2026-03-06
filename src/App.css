@@ -1,0 +1,67 @@
+body {
+  background: #b954d5;
+  color: black;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.navbar {
+  background: #5a0451;
+  padding: 15px;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: black;
+  text-decoration: none;
+}
+
+.search-input {
+  padding: 10px;
+  width: 60%;
+  margin: 20px;
+}
+
+.mood-box {
+  margin: 20px;
+}
+
+.mood-box input {
+  padding: 8px;
+}
+
+.mood-box button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  background: #5c1755;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #5a0451;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.card button {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
